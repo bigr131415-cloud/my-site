@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حل حسابك على الموقع | دخول سريع</title>
+  <style>
+    :root {
+      --bg-color: #0b0f19;
+      --card-bg: #131a2a;
+      --surface: #1a2336;
+      --border-color: #243049;
+      --primary: #3b82f6;
+      --primary-hover: #2563eb;
+      --success-bg: rgba(16, 185, 129, 0.14);
+      --warning-bg: rgba(245, 158, 11, 0.14);
+      --warning-border: #f59e0b;
+      --danger-bg: rgba(239, 68, 68, 0.14);
+      --danger-border: #ef4444;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+      line-height: 1.65;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 460px;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+    }
+
+    .telegram-alert {
+      display: none;
+      background: var(--warning-bg);
+      border: 1px solid var(--warning-border);
+      color: #fde68a;
+      padding: 12px 14px;
+      border-radius: 14px;
+      margin-bottom: 16px;
+      font-size: 0.92rem;
+    }
+
+    .telegram-alert strong {
+      display: block;
+      color: #fbbf24;
+      margin-bottom: 3px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .badge-icon {
+      width: 58px;
+      height: 58px;
+      margin: 0 auto 10px;
+      border-radius: 16px;
+      background: rgba(59, 130, 246, 0.16);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+    }
+
+    h1 {
+      font-size: 1.32rem;
+      margin-bottom: 4px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .features-box {
+      background: var(--surface);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+
+    .feature-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-size: 0.94rem;
+    }
+
+    .feature-line:last-child {
+      margin-bottom: 0;
+    }
+
+    .status-box {
+      background: var(--success-bg);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 14px;
+      padding: 15px;
+      text-align: center;
+      margin-bottom: 16px;
+      font-size: 0.94rem;
+    }
+
+    .status-box.error {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+      color: #fca5a5;
+    }
+
+    .timer-badge {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.2);
+      color: #6ee7b7;
+      font-weight: bold;
+      font-size: 0.88rem;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background-color: var(--primary);
+      color: #fff;
+      font-weight: 600;
+      padding: 13px 16px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      font-size: 0.98rem;
+      transition: background 0.2s ease;
+      margin-bottom: 10px;
+    }
+
+    .btn:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.05);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div id="tgAlert" class="telegram-alert">
+      <strong>⚠️ تم الفتح داخل تيليجرام</strong>
+      دوس على الثلاث نقاط بالأعلى ثم اختر <b>«افتح في جوجل كروم» 👇</b> لضمان حفظ الجلسة بشكل سليم.
+    </div>
+
+    <div class="header">
+      <div class="badge-icon">🔐</div>
+      <h1>حل حسابك على الموقع</h1>
+      <p class="subtitle">دخول مباشر عبر الرابط المؤقت</p>
+    </div>
+
+    <div class="features-box">
+      <div class="feature-line">
+        <span>🌐</span>
+        <span><b>حل حسابك على الموقع</b></span>
+      </div>
+      <div class="feature-line">
+        <span>🔐</span>
+        <span>الرابط بيفتحك وأنت داخل بحسابك على طول، ويشتغل <b>مرة واحدة خلال 10 دقايق</b></span>
+      </div>
+      <div class="feature-line">
+        <span>🧭</span>
+        <span>لو اتفتح جوه تيليجرام، دوس <b>«افتح في جوجل كروم» 👇</b></span>
+      </div>
+    </div>
+
+    <div id="statusBox" class="status-box">
+      <div id="statusMessage">في انتظار فتح رابط الدخول المؤقت...</div>
+      <div id="countdownText" class="timer-badge" style="display: none;">الوقت المتبقي: 10:00</div>
+    </div>
+
+    <button class="btn" onclick="testMagicLink()">تجربة فتح رابط دخول صالح (10 دقائق)</button>
+    <a href="https://t.me/Amr1bot" target="_blank" class="btn btn-outline">العودة إلى البوت</a>
+  </div>
+
+  <script>
+    const ua = navigator.userAgent || "";
+    if (/Telegram/i.test(ua) || typeof window.TelegramWebviewProxy !== "undefined") {
+      document.getElementById("tgAlert").style.display = "block";
+    }
+
+    const statusBox = document.getElementById("statusBox");
+    const statusMessage = document.getElementById("statusMessage");
+    const countdownText = document.getElementById("countdownText");
+    let timerInterval;
+
+    function startCountdown(seconds) {
+      clearInterval(timerInterval);
+      countdownText.style.display = "inline-block";
+      let left = seconds;
+
+      timerInterval = setInterval(() => {
+        const mins = String(Math.floor(left / 60)).padStart(2, "0");
+        const secs = String(left % 60).padStart(2, "0");
+        countdownText.textContent = `الوقت المتبقي: ${mins}:${secs}`;
+
+        if (left <= 0) {
+          clearInterval(timerInterval);
+          statusBox.classList.add("error");
+          statusMessage.innerHTML = "❌ انتهت مدة الـ 10 دقائق. اطلب رابطاً جديداً.";
+          countdownText.style.display = "none";
+        }
+        left
+    
